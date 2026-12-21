@@ -42,22 +42,22 @@ AIFFEL_quest_rs
 └── DeepDive
     ├── DeepDive_01_CAM
     │   └── README.md
-    │   ├── DeepDive_02_ObjectDetection
-    │	│  └── README.md
-    │   ├── DeepDive_03_Segmentation
-    │	│  └── README.md
-    │   ├── DeepDive_04_PoseEstimation
-    │	│  └── README.md
-    │   ├── DeepDive_05_Attention
-    │ 	│  └── README.md
-    │   ├── DeepDive_06_Transformer
-    │ 	│  └── README.md
-    │   ├── DeepDive_07_BERT
-    │	│  └── README.md
-    │   ├── DeepDive_08_KoChatGPT
-    │ 	│  └── README.md
-    │   └── DeepDive_09_GenerativeAI
-           └── README.md
+    ├── DeepDive_02_ObjectDetection
+   	│   └── README.md
+    ├── DeepDive_03_Segmentation
+    │   └── README.md
+    ├── DeepDive_04_PoseEstimation
+    │   └── README.md
+    ├── DeepDive_05_Attention
+    │   └── README.md
+    ├── DeepDive_06_Transformer
+    │   └── README.md
+    ├── DeepDive_07_BERT
+    │   └── README.md
+    ├── DeepDive_08_KoChatGPT
+    │   └── README.md
+    └── DeepDive_09_GenerativeAI
+        └── README.md
 ```
 
 ※ 실제 퀘스트 개수와 주제에 맞게 구조를 수정합니다.
